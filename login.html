@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Signup</title>
+    <style>
+        body {
+            
+            background-image: url("https://imgs.search.brave.com/FE8sy_WYNlyWoJARGvjjS2Wd0twDMJMAeAtZHVjfWUM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJhY2Nlc3Mu/Y29tL2Z1bGwvMjMx/NDk1MC5qcGc");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        
+        .parent-container {
+            background-color: rgba(255, 255, 255, 0.9); 
+            width: 350px;
+            border-radius: 15px;
+            text-align: center;
+            padding: 30px 20px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px); /* Blurs the background behind the card */
+        }
+
+        h3 {
+            color: #2d3436;
+            margin-bottom: 25px;
+            letter-spacing: 2px;
+        }
+
+        .form-field {
+            margin: 15px 0;
+        }
+
+        .form-field input {
+            padding: 12px;
+            width: 90%;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            outline: none;
+            background: #f9f9f9;
+            transition: 0.3s;
+        }
+
+        .form-field input:focus {
+            border-color: #764ba2;
+            background: #fff;
+        }
+
+        .form-checkbox {
+            margin: 15px auto;
+            width: 90%;
+            text-align: left;
+            font-size: 0.75rem;
+            color: #555;
+        }
+
+        
+        .btn-grad {
+            background-image: linear-gradient(to right, #667eea 0%, #764ba2 51%, #667eea 100%);
+            margin: 20px auto;
+            padding: 15px;
+            width: 90%;
+            text-align: center;
+            text-transform: uppercase;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: white;
+            border-radius: 50px;
+            display: block;
+            outline: none;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(118, 75, 162, 0.4);
+        }
+
+        .btn-grad:hover {
+            background-position: right center;
+            transform: translateY(-2px);
+        }
+
+        .login-link {
+            margin-top: 20px;
+            font-size: 0.85rem;
+            color: #444;
+        }
+
+        .login-link a {
+            color: #764ba2;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<form class="parent-container">
+    <h3>CREATE ACCOUNT</h3>
+    
+    <div class="form-field">
+        <input type="text" placeholder="Full Name" required />
+    </div>
+    
+    <div class="form-field">
+        <input type="email" placeholder="Email Address" required />
+    </div>
+    
+    <div class="form-field">
+        <input type="password" placeholder="Password" required />
+    </div>
+    
+    <div class="form-field">
+        <input type="password" placeholder="Confirm Password" required />
+    </div>
+    
+    <div class="form-checkbox">
+        <input type="checkbox" id="agree" required />
+        <label for="agree">I agree to the <a href="#">Terms of Service</a></label>
+    </div>
+    
+    <button type="submit" class="btn-grad">SIGN UP</button>
+    
+    <div class="login-link">
+        Already have an account? <a href="#">Login here</a>
+    </div>
+</form>
+
+</body>
+</html>
